@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hum2melody"
+version = "1.0.0"
+description = "Convert humming to MIDI with instrument selection"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy",
+    "sounddevice",
+    "crepe",
+    "tensorflow",
+    "pretty_midi",
+]
+
+[project.scripts]
+hum2melody = "hum2melody.cli:main"
